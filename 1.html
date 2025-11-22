@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Rishi's Restaurant — Social & Footer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f7f4;
+      color: #222;
+    }
+
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    /* Banner (uses your uploaded image) */
+    .banner {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.6);
+    }
+    .banner .banner-text {
+      position: absolute;
+      text-align: center;
+      padding: 10px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+
+    /* Social section */
+    .social {
+      background: white;
+      border-radius: 8px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .social .follow {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .social .icons {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    /* simple round icon buttons (text + emoji) */
+    .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      color: #222;
+      background: rgba(0,0,0,0.05);
+      font-weight: 600;
+    }
+    .icon:hover { background: rgba(0,0,0,0.1); cursor:pointer; }
+
+    /* Footer */
+    footer {
+      margin-top: 20px;
+      background: #222;
+      color: #eee;
+      padding: 18px 0;
+    }
+
+    .footer-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 15px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .footer-left, .footer-right {
+      min-width: 220px;
+    }
+
+    .footer h4 {
+      margin: 0 0 8px 0;
+      color: #fff;
+    }
+
+    .footer p, .footer li, .footer a {
+      color: #ddd;
+      margin: 0 0 6px 0;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .social-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .small {
+      font-size: 13px;
+      color: #bbb;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .social { flex-direction: column; align-items: flex-start; }
+      .banner { height: 100px; }
+      .footer-inner { flex-direction: column; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍽️ Rishi's Restaurant</h1>
+    <div style="opacity:0.95">Delicious food • Great ambience • Friendly service</div>
+  </header>
+
+  <div class="container">
+
+    <!-- Banner using uploaded image file -->
+    <div class="banner" aria-hidden="true">
+      <!-- local image path (from your upload) -->
+      <img src="/mnt/data/3aec2615-3646-4610-8fe2-92cf9ded4c9b.png" alt="Restaurant highlight banner">
+      <div class="banner-text">
+        In this project, you will be creating a social media section and footer section for the restaurant website as a continuation of your previous projects.
+      </div>
+    </div>
+
+    <!-- Social media / Follow section -->
+    <div class="social" role="region" aria-label="Follow us section">
+      <div class="follow">Follow us for updates & offers:</div>
+
+      <div class="icons">
+        <!-- These are simple links. Replace # with real URLs later. -->
+        <a class="icon" href="#" title="Visit our Facebook">👍 Facebook</a>
+        <a class="icon" href="#" title="Visit our Instagram">📸 Instagram</a>
+        <a class="icon" href="#" title="Visit our Twitter / X">🐦 X</a>
+        <a class="icon" href="#" title="Visit our YouTube">▶️ YouTube</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <h4>Rishi's Restaurant</h4>
+        <p>Fresh food • Warm service • Cozy place</p>
+        <p class="small">Open: Mon - Sun, 10:00 AM - 10:00 PM</p>
+      </div>
+
+      <div class="footer-right">
+        <h4>Contact</h4>
+        <p>📞 98765 43210</p>
+        <p>📍 Main Market, Your City</p>
+
+        <h4 style="margin-top:12px">Quick Links</h4>
+        <ul class="social-list">
+          <li><a href="#" style="color:inherit">Menu</a></li>
+          <li><a href="#" style="color:inherit">Reservation</a></li>
+          <li><a href="#" style="color:inherit">Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="max-width:900px;margin:12px auto 20px;padding:0 15px;color:#bbb;text-align:center">
+      © 2025 Rishi's Restaurant — All rights reserved
+    </div>
+  </footer>
+
+</body>
+</html>
